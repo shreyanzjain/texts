@@ -16,10 +16,10 @@ export const blog: BlogContent = {
   page: "./blog.md",
   posts: [
     {
-      id: "a-calmer-starting-point",
-      title: "a calmer starting point",
-      date: "DEC 04, 2026",
-      file: "./posts/a-calmer-starting-point.md",
+      id: "sqlean",
+      title: "sqlean",
+      date: "DEC 13, 2026",
+      file: "./posts/sqlean.md",
     },
   ],
 };
