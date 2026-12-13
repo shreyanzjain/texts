@@ -21,6 +21,17 @@
         } catch (e) {}
       })()
     </script>
+    <script>
+      (function () {
+        try {
+          var redirect = sessionStorage.getItem('pages-redirect')
+          if (redirect) {
+            sessionStorage.removeItem('pages-redirect')
+            history.replaceState(null, '', '/texts' + redirect)
+          }
+        } catch (e) {}
+      })()
+    </script>
     <style>
       @keyframes boot-shimmer {
         to {

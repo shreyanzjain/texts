@@ -11,6 +11,12 @@ npm run dev
 
 Open the URL printed by Vite (usually http://localhost:5173).
 
+## Deployment
+
+Pushes to `main` trigger `.github/workflows/deploy.yml`, which runs `npm ci && npm run build` and deploys `dist/` with `actions/deploy-pages`. In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**.
+
+Vite is configured with `base: '/texts/'`, so the site is served at `https://shreyanzjain.github.io/texts/`. The build step also emits `dist/404.html` from `index.html`; it restores deep links like `/texts/blog/:id` that GitHub Pages would otherwise 404 on.
+
 ## Scripts
 
 | Command | Description |
