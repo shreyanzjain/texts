@@ -1,3 +1,3 @@
 # blog
 
-A bunch of exploratory documents
+A bunch of documents
